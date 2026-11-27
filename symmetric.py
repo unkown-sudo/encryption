@@ -1,0 +1,6 @@
+key=input('enter a hex_string')
+hex_key=int(key, 16)
+plain=input('enter you r string here')
+cipher=bytes(b ^ key for i in plain)
+print(f'It is your plain text {plain}')
+print(f'It is your cipher text {cipher}')
